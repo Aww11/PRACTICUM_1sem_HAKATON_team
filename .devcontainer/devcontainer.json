@@ -1,0 +1,17 @@
+{
+  "name": "RU Liquidity Sentinel",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install -r requirements.txt",
+  "postAttachCommand": "python pipeline.py && (python backend_service.py 8000 & python -m streamlit run app.py --server.port 8501 --server.address 0.0.0.0)",
+  "forwardPorts":[8000, 8501],
+  "portsAttributes": {
+    "8000": {
+      "label": "Web Interface (backend_service)",
+      "onAutoForward": "openBrowser"
+    },
+    "8501": {
+      "label": "Streamlit Dashboard",
+      "onAutoForward": "notify"
+    }
+  }
+}
