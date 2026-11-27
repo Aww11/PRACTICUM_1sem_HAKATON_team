@@ -1,5 +1,7 @@
 # RU Liquidity Sentinel
 
+[![Open in GitHub Codespaces](https://github.com)](https://codespaces.new)
+
 Early warning system for ruble money market liquidity stress.
 
 ## Run
